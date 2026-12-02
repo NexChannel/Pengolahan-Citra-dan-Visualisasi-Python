@@ -135,6 +135,7 @@ Praktikum ketiga memperkenalkan proses konvolusi citra secara manual. Alur yang 
 6. Menerapkan kernel mean berukuran `3 × 3` untuk proses smoothing atau pengurangan noise.
 7. Menyiapkan kernel Gaussian berukuran `5 × 5` untuk menghasilkan penghalusan yang lebih terarah.
 8. Menampilkan hasil filter dalam skala abu-abu.
+<img width="404" height="405" alt="image" src="https://github.com/user-attachments/assets/0f90d245-b984-43dc-935d-cfa059cdba10" />
 
 Secara konsep, konvolusi menghitung nilai piksel keluaran dari lingkungan piksel di sekitarnya berdasarkan bobot kernel. Kernel mean memberikan bobot yang sama, sedangkan kernel Gaussian memberikan bobot lebih besar pada area pusat.
 
@@ -154,6 +155,8 @@ Praktikum keempat membahas operasi morfologi dasar menggunakan OpenCV. Program:
 4. Menerapkan dilasi dengan `cv2.dilate()`.
 5. Menampilkan citra input, citra hasil erosi, dan citra hasil dilasi.
 6. Menampilkan histogram intensitas untuk setiap citra.
+<img width="1606" height="1606" alt="image" src="https://github.com/user-attachments/assets/80ed913c-01e0-4d60-9c78-9168a566362d" />
+
 
 ### Konsep operasi
 
@@ -171,7 +174,11 @@ File: [`praktikum5.py`](./praktikum5.py)
 Praktikum kelima menggabungkan segmentasi warna dan operasi morfologi opening. Tahap pemrosesannya adalah:
 
 1. Membaca `kucing.jpeg` menggunakan scikit-image.
+<img width="552" height="400" alt="image" src="https://github.com/user-attachments/assets/54198d47-3e70-47d3-822b-5971cae75fa5" />
+
 2. Mengubah citra ke ruang warna HSV dengan `cv2.cvtColor()`.
+<img width="986" height="366" alt="image" src="https://github.com/user-attachments/assets/fc84a016-9425-4ad4-8950-2b64ea51d504" />
+
 3. Menentukan rentang warna biru melalui dua batas array HSV.
 4. Membuat mask menggunakan `cv2.inRange()`.
 5. Menghasilkan citra hasil segmentasi menggunakan `cv2.bitwise_and()`.
