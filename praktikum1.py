@@ -11,7 +11,7 @@ Original file is located at
 # Program untuk mencetak nama, umur, dan hobi
 
 # Mencetak nama saya
-print('Nama saya: Abdul Latif') # Mencetak nama saya
+print('Nama saya: Nexvel') # Mencetak nama saya
 
 # Mencetak umur saya
 print('Umur saya: 20 tahun') # Mencetak umur saya
@@ -20,11 +20,11 @@ print('Umur saya: 20 tahun') # Mencetak umur saya
 print('Hobi saya: Menonton dan main game') # Mencetak hobi saya
 
 # Menggabungkan string dengan menggunakan +
-print('Nama saya: ' + 'Abdul Latif' + ', Umur saya: ' + '20 tahun' + ', Hobi saya: ' + 'Menonton dan main game')
+print('Nama saya: ' + 'Nexvel' + ', Umur saya: ' + '20 tahun' + ', Hobi saya: ' + 'Menonton dan main game')
 # Menggabungkan beberapa string dengan tanda +, hasilnya jadi satu baris.
 
 # Menggabungkan string dengan menggunakan ,
-print('Nama saya:', 'Abdul Latif', ', Umur saya:', '20 tahun', ', Hobi saya:', 'Menonton dan main game')
+print('Nama saya:', 'Nexvel', ', Umur saya:', '20 tahun', ', Hobi saya:', 'Menonton dan main game')
 # Menggabungkan beberapa string dengan tanda koma, hasilnya tetap dalam satu baris dengan spasi otomatis antar kata.
 
 #NO 3
