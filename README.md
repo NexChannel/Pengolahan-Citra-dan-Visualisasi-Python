@@ -95,13 +95,29 @@ students = [23, 17, 35, 29, 12]
 Visualisasi yang dibuat meliputi:
 
 - grafik garis fungsi `1 + cos(2πt)` dengan warna merah dan garis putus-putus;
+<img width="576" height="455" alt="image" src="https://github.com/user-attachments/assets/f545567e-cfc7-468e-a5b6-919a2dfd47a5" />
+
 - grafik garis fungsi `1 + sin(2πt)` dengan garis bantu pada sumbu tertentu;
+
+<img width="1010" height="547" alt="image" src="https://github.com/user-attachments/assets/b7e405a2-b6cf-4c3f-af9d-066d433cee04" />
+
 - diagram batang horizontal sederhana;
+<img width="872" height="448" alt="image" src="https://github.com/user-attachments/assets/63041e9a-1a68-4a18-ae3c-0860ce2bf369" />
+
 - diagram batang berwarna dengan label nilai pada setiap batang;
+<img width="877" height="470" alt="image" src="https://github.com/user-attachments/assets/dc6035b7-bdd1-43e9-b3e2-99612ec4a786" />
+
 - diagram pie dengan persentase;
+<img width="411" height="427" alt="image" src="https://github.com/user-attachments/assets/be510afa-60fa-4243-a7d0-e3a360b30df3" />
+
 - diagram pie dengan efek `explode` dan bayangan;
+<img width="411" height="405" alt="image" src="https://github.com/user-attachments/assets/3bda1244-4790-4b64-bca7-ea2044001f94" />
+
 - subplot fungsi cosinus teredam, sinus, dan eksponensial;
+<img width="1189" height="590" alt="image" src="https://github.com/user-attachments/assets/1526f303-8ab1-4faf-9c8b-3cd097807de0" />
+
 - kombinasi tiga subplot berupa pie chart, pie chart dengan `explode`, dan bar chart.
+<img width="989" height="1475" alt="image" src="https://github.com/user-attachments/assets/dbdffddd-8fa3-4693-acfd-6beeb86f4f65" />
 
 Materi inti yang dipelajari adalah pembuatan array dengan `np.arange()` dan `np.linspace()`, konfigurasi ukuran figure, judul, label sumbu, grid, warna, gaya garis, anotasi, subplot, dan `plt.tight_layout()`.
 
